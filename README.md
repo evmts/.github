@@ -1,7 +1,22 @@
-# Community Health Files
+# EVMts Organization Community Health Files
 
-The default community health files for all [evmts](https://github.com/evmts) repos on GitHub.
+[![Validate Org Files](https://github.com/evmts/.github/actions/workflows/ci.yml/badge.svg)](https://github.com/evmts/.github/actions/workflows/ci.yml)
 
-Read [GitHub's docs](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) to learn more.
+Default community health files and GitHub organization profile for all [`evmts`](https://github.com/evmts) repositories.
 
+## Contents
 
+- [`profile/README.md`](./profile/README.md) — Organization profile displayed at [github.com/evmts](https://github.com/evmts)
+- [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — Default Code of Conduct for `evmts` repositories
+- [`SECURITY.md`](./SECURITY.md) — Default security reporting policy for `evmts` repositories
+- [`scripts/validate-org-files.mjs`](./scripts/validate-org-files.mjs) — Validation script for markdown links, repo references, and org hygiene
+
+## Verification
+
+```bash
+node scripts/validate-org-files.mjs
+# Also verify live HTTP status of every external URL and GitHub repo reference:
+node scripts/validate-org-files.mjs --check-urls
+```
+
+Read [GitHub's docs on default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file) to learn more.
