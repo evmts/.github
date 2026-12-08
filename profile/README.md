@@ -26,6 +26,32 @@ From formally verified EVM engines and zero-overhead native primitives to local-
 - **Benchmarks & Methodology:** [`evm-client-benchmarks`](https://github.com/evmts/evm-client-benchmarks) · [`benchmark-methodology`](https://github.com/evmts/benchmark-methodology)
 - **Apps:** [`tevm-games`](https://github.com/evmts/tevm-games) ([games.tevm.sh](https://games.tevm.sh))
 
+## Agent Skills & MCP Servers
+
+Install a skill with the [`skills`](https://github.com/vercel-labs/skills) CLI. Each skill below is on the default branch of its repository and was listed under this name by `npx skills add <repository> --list` on 2026-12-07.
+
+| Skill | Install | MCP server |
+|---|---|---|
+| [`voltaire`](https://github.com/evmts/skills/blob/main/voltaire/SKILL.md) | `npx skills add evmts/skills --skill voltaire` | Hosted docs search, command below |
+| [`tevm`](https://github.com/evmts/tevm/blob/main/skills/tevm/SKILL.md) | `npx skills add evmts/tevm --skill tevm` | None published |
+| [`tevm-effect`](https://github.com/evmts/tevm-effect/blob/main/skills/tevm-effect/SKILL.md) | `npx skills add evmts/tevm-effect` | None |
+| [`tevm-chains`](https://github.com/evmts/chains/blob/main/skills/tevm-chains/SKILL.md) | `npx skills add evmts/chains` | None |
+| [`zevm`](https://github.com/evmts/zevm/blob/main/skills/zevm/SKILL.md) | `npx skills add evmts/zevm --skill zevm` | `zevm mcp` over stdio, built from a checkout |
+| [`ape-zevm`](https://github.com/evmts/ape-zevm/blob/main/skills/ape-zevm/SKILL.md) | `npx skills add evmts/ape-zevm` | None |
+| [`guillotine-sdk-builder`](https://github.com/evmts/guillotine/blob/main/skills/guillotine-sdk-builder/SKILL.md) | `npx skills add evmts/guillotine --skill guillotine-sdk-builder` | None |
+| [`chop`](https://github.com/evmts/chop/blob/main/SKILL.md) | `npx skills add evmts/chop` | `chop-mcp` over stdio, built from a checkout |
+| [`stax`](https://github.com/evmts/stax/blob/main/skills/stax/SKILL.md) | `npx skills add evmts/stax` | `bun --cwd <checkout> packages/mcp/src/stdio.ts` |
+| [`z-ens-normalize`](https://github.com/evmts/z-ens-normalize/blob/main/skills/z-ens-normalize/SKILL.md) | `npx skills add evmts/z-ens-normalize` | None |
+| [`benchmark-methodology`](https://github.com/evmts/benchmark-methodology/blob/main/SKILL.md) | `npx skills add evmts/benchmark-methodology` | None |
+
+The Voltaire docs server is the only hosted MCP server. The three stdio servers have no published package and run from a build of their repository.
+
+```bash
+claude mcp add --transport http voltaire https://voltaire.tevm.sh/mcp
+```
+
+The [`evmts/skills` index](https://github.com/evmts/skills#other-tevm-skills-and-mcp-servers) says what each skill is for and how the `voltaire` skill is checked against `@tevm/voltaire`.
+
 ## Quick Start (TypeScript)
 
 ```bash

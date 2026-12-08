@@ -6,7 +6,7 @@ Default community health files and GitHub organization profile for all [`evmts`]
 
 ## Contents
 
-- [`profile/README.md`](./profile/README.md) — Organization profile displayed at [github.com/evmts](https://github.com/evmts)
+- [`profile/README.md`](./profile/README.md) — Organization profile displayed at [github.com/evmts](https://github.com/evmts), including the index of public agent skills and MCP servers
 - [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — Default Code of Conduct for `evmts` repositories
 - [`SECURITY.md`](./SECURITY.md) — Default security reporting policy for `evmts` repositories
 - [`scripts/validate-org-files.mjs`](./scripts/validate-org-files.mjs) — Validation script for markdown links, repo references, and org hygiene
