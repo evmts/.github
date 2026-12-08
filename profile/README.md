@@ -35,6 +35,7 @@ Install a skill with the [`skills`](https://github.com/vercel-labs/skills) CLI. 
 | [`voltaire`](https://github.com/evmts/skills/blob/main/voltaire/SKILL.md) | `npx skills add evmts/skills --skill voltaire` | Hosted docs search, command below |
 | [`tevm`](https://github.com/evmts/tevm/blob/main/skills/tevm/SKILL.md) | `npx skills add evmts/tevm --skill tevm` | None published |
 | [`tevm-effect`](https://github.com/evmts/tevm-effect/blob/main/skills/tevm-effect/SKILL.md) | `npx skills add evmts/tevm-effect` | None |
+| [`tevm-compiler`](https://github.com/evmts/compiler/blob/main/skills/tevm-compiler/SKILL.md) | `npx skills add evmts/compiler` | None |
 | [`tevm-chains`](https://github.com/evmts/chains/blob/main/skills/tevm-chains/SKILL.md) | `npx skills add evmts/chains` | None |
 | [`zevm`](https://github.com/evmts/zevm/blob/main/skills/zevm/SKILL.md) | `npx skills add evmts/zevm --skill zevm` | `zevm mcp` over stdio, built from a checkout |
 | [`ape-zevm`](https://github.com/evmts/ape-zevm/blob/main/skills/ape-zevm/SKILL.md) | `npx skills add evmts/ape-zevm` | None |
